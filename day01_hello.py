@@ -1,0 +1,1 @@
+print("Day 1: Bat dau hanh trinh Data Engineer & AI!");
